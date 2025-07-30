@@ -28,8 +28,6 @@ This guide covers all configuration options available in IotaPlayer.
 - **Font Name:** Application font family
   - Default: "Noto Sans"
   - Can use any system font
-- **Font Size:** Text size throughout the application
-- **Font Weight:** Bold, normal, or light text
 
 ## Appearance Settings
 
@@ -41,12 +39,6 @@ This guide covers all configuration options available in IotaPlayer.
   - Automatic: Uses system accent color
   - Custom: Choose any hex color value
   - Examples: `#ff50aa`, `#4d1833`, `#007acc`
-
-### Color Options
-- **Background Color:** Main window background
-- **Text Color:** Primary text color
-- **Accent Color:** Highlight and button colors
-- **Border Color:** Window and element borders
 
 ### Theme Integration
 - **System Theme:** Automatically match system appearance

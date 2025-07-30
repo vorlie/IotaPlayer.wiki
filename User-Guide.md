@@ -54,6 +54,7 @@ IotaPlayer supports standard media keys:
 - **Play/Pause:** `Media Play/Pause` (usually Fn+F7)
 - **Next Track:** `Media Next` (usually Fn+F6)
 - **Previous Track:** `Media Previous` (usually Fn+F5)
+> Might not work on linux systems, because currently MPRIS is read-only.
 
 ## Song Information
 
@@ -151,21 +152,8 @@ Artist - Title [YouTubeID].mp3
 
 ## Keyboard Shortcuts
 
-### Playback
-- **Space:** Play/Pause
-- **Left Arrow:** Previous track
-- **Right Arrow:** Next track
-- **Up/Down Arrow:** Volume up/down
-
 ### Playlist Management
 - **Delete:** Remove selected playlist
-- **Ctrl+R:** Reload playlists
-- **Ctrl+O:** Open playlist maker
-
-### General
-- **F1:** Open About dialog
-- **Ctrl+Q:** Quit application
-- **Ctrl+S:** Open Settings
 
 ## Advanced Features
 

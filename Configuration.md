@@ -193,4 +193,3 @@ To backup your settings:
 **Related Pages:**
 - [User Guide](User-Guide) - How to use features
 - [Troubleshooting](Troubleshooting) - Solve problems
-- [Advanced Usage](Advanced-Usage) - Expert configuration 

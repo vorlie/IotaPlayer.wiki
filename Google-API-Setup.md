@@ -185,17 +185,6 @@ mv token.pickle ~/.config/IotaPlayer/
 3. **Ensure audio files** are accessible
 4. **Check playlist format** is correct
 
-### Debug Mode
-Enable debug logging for detailed error information:
-```bash
-# Set debug environment variable
-export IOTAPLAYER_DEBUG=1
-python main.py
-
-# Check logs for detailed errors
-tail -f combined_app.log
-```
-
 ### Reset Authentication
 If authentication is corrupted:
 ```bash

@@ -202,4 +202,3 @@ Artist - Title [YouTubeID].mp3
 **Related Pages:**
 - [Configuration](Configuration) - Advanced settings
 - [Troubleshooting](Troubleshooting) - Common problems
-- [Advanced Usage](Advanced-Usage) - Expert features 

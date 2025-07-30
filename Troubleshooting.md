@@ -247,7 +247,7 @@ This guide helps you solve common issues with IotaPlayer.
    ```bash
    python3 -m venv venv
    source venv/bin/activate
-   pip install -r requirements.txt
+   pip install -r requirements.txt --ignore-requires-python
    ```
 
 #### Missing Dependencies
@@ -256,7 +256,7 @@ This guide helps you solve common issues with IotaPlayer.
 **Solutions:**
 1. **Install Dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install -r requirements.txt --ignore-requires-python
    ```
 
 2. **Install Specific Packages:**

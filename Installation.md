@@ -115,7 +115,7 @@ git clone https://github.com/vorlie/IotaPlayer.git
 cd IotaPlayer
 python3 -m venv venv
 source venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt --ignore-requires-python
 ```
 
 #### Step 3: Run the Application

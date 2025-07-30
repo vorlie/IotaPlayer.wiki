@@ -61,4 +61,3 @@ IotaPlayer is licensed under the GNU General Public License v3. See the [LICENSE
 - [Configuration](Configuration)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
-- [Advanced Usage](Advanced-Usage) 
